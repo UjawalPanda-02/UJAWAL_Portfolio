@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 840" role="img" aria-labelledby="title desc">
+  <title id="title">Profile photo placeholder</title><desc id="desc">A premium dark portrait placeholder with U P monogram and mint-violet orbital lines. Replace with your own photograph.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#13251F"/><stop offset="1" stop-color="#0B111B"/></linearGradient>
+    <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00D99A"/><stop offset="1" stop-color="#823FE8"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#00D99A" stop-opacity=".22"/><stop offset="1" stop-color="#00D99A" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="720" height="840" rx="36" fill="url(#bg)"/>
+  <circle cx="360" cy="365" r="315" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#orb)" stroke-opacity=".6"><ellipse cx="360" cy="365" rx="260" ry="105" transform="rotate(-28 360 365)" stroke-width="2"/><ellipse cx="360" cy="365" rx="280" ry="160" transform="rotate(48 360 365)" stroke-width="1.5"/><circle cx="360" cy="365" r="205" stroke-dasharray="4 12"/></g>
+  <circle cx="360" cy="315" r="92" fill="#20372F" stroke="#00D99A" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M198 664c18-118 80-176 162-176s144 58 162 176" fill="#20372F" stroke="#823FE8" stroke-opacity=".65" stroke-width="2"/>
+  <text x="360" y="347" fill="#F2FFF9" font-family="Arial,sans-serif" font-size="72" font-weight="700" text-anchor="middle">UP</text>
+  <rect x="104" y="742" width="512" height="1" fill="#A8C9BC" fill-opacity=".3"/>
+  <text x="360" y="784" fill="#B6D4C8" font-family="Arial,sans-serif" font-size="17" letter-spacing="4" text-anchor="middle">ADD YOUR PROFILE PHOTO</text>
+</svg>
